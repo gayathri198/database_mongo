@@ -1,6 +1,28 @@
 {
+  "name": "sql",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/gayathri198/backend_node#readme",
+  "bugs": {
+    "url": "https://github.com/gayathri198/backend_node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gayathri198/backend_node.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
   "dependencies": {
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
     "mysql2": "^3.16.2"
   }
 }
